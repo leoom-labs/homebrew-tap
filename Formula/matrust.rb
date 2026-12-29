@@ -3,19 +3,19 @@
 class Matrust < Formula
   desc "Numerical workspace that runs a subset of the MATLAB language"
   homepage "https://matrust.dev"
-  version "0.1.5"
+  version "0.1.6"
   license "GPL-3.0-or-later"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/leoom-labs/matrust/releases/download/v0.1.5/MatRust-0.1.5-macos-arm64.tar.gz"
-    sha256 "115885c2ebb8ee4f78e3b0aaa11b8b0b31fd57a7c023403bc8f25a9613f01a22"
+    url "https://github.com/leoom-labs/matrust/releases/download/v0.1.6/MatRust-0.1.6-macos-arm64.tar.gz"
+    sha256 "7ea0621fe127279e87fc37e583ae9a338b1dce842f833fde3c780df39a1b1b9a"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/leoom-labs/matrust/releases/download/v0.1.5/MatRust-0.1.5-linux-x64.tar.gz"
-    sha256 "2573bff9f3452b0fa3e6d3dfa555e9946d790a901f79cdad6b97232e50601710"
+    url "https://github.com/leoom-labs/matrust/releases/download/v0.1.6/MatRust-0.1.6-linux-x64.tar.gz"
+    sha256 "d29b21417060d7e3ff5d92851ea3ed33206e52b13ffbdc0a32c32f30cd26115b"
   end
 
   def install
